@@ -1,6 +1,6 @@
 # Garmin — Reportes de sueño
 
-**Última consulta exitosa a Garmin:** 20/12/2026 a las 16:17 (Argentina)
+**Última consulta exitosa a Garmin:** 21/12/2026 a las 19:34 (Argentina)
 
 ## Reportes
 
